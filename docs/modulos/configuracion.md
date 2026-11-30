@@ -43,8 +43,9 @@
 |--------|-------------|
 | Nombre de empresa | Título en login y panel |
 | Eslogan / tagline | Texto secundario |
-| Logo | Imagen institucional |
-| Colores | Barra lateral, texto, color primario y acento |
+| Logo | Imagen institucional (permite sugerir colores a partir del logo) |
+| Colores | Barra lateral, texto, color primario y acento (con ajuste automático de contraste y aviso si se modifica para legibilidad) |
+| Papel de tickets | Ancho de impresión térmica: **80 mm (estándar)** o **58 mm (compacta)** para tickets de venta y de cita |
 | Vista previa | Cambios visibles al guardar |
 
 Los datos de **marca** (nombre, logo, color primario y acento) también se aplican a los **correos transaccionales** de tu clínica (por ejemplo, restablecer contraseña), enviados de forma centralizada por RemiAppManager cuando la integración está activa.
@@ -69,11 +70,11 @@ Los cambios se ven de inmediato para todos los usuarios, incluida la pantalla de
 
 **Efectos de la integración:**
 
-- Validación de licencia al iniciar sesión
+- Validación de licencia al iniciar sesión y actualización automática ante cambios de estado desde la plataforma
 - Recepción de mensajes y avisos desde la plataforma
 - Sincronización con el panel central de soporte
 
-> La conexión entre sistemas la configura tu equipo de soporte o plataforma. En el panel solo necesitas pegar los datos que te entreguen y usar **Probar conexión**.
+> En instalaciones con **modo centralizado** activo, los secretos los gestiona el operador de la plataforma y solo verás el identificador de tu clínica; en instalaciones independientes, pega los datos que te entreguen y usa **Probar conexión**.
 
 ---
 

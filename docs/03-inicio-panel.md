@@ -6,12 +6,14 @@ La pantalla **Inicio** (`/panel`) es accesible para cualquier usuario autenticad
 
 ## Qué muestra el inicio
 
+El inicio funciona como un tablero operativo que se adapta a tus permisos:
+
 | Bloque | Visible si el usuario tiene |
 |--------|----------------------------|
-| Resumen de inventario (stock bajo, valor) | `catalog`, `inventory` o `reports` |
-| Ventas recientes / tendencias | `pos` o `reports` |
-| Citas del día / consultorio | `clinic.reception`, `clinic.consultation` o `clinic.clients` |
-| Accesos rápidos | Según secciones disponibles |
+| **Agenda de hoy** (citas del día, incluyendo citas en curso o pendientes por atender) | `clinic.reception` o `clinic.consultation` |
+| **Inventario por atender** (productos con stock bajo o por reabastecer) | `reports` |
+| **Resumen del día y tendencias** (inventario, ventas recientes, citas del día y gráfica) | `pos` o `reports` |
+| **Accesos rápidos** (al final del tablero) | Según secciones disponibles |
 
 Si un usuario solo tiene `pos` (cajero), el inicio es mínimo y la interfaz lo redirige preferentemente al POS.
 

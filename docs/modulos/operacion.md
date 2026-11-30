@@ -16,12 +16,12 @@ Módulo de **punto de venta** e **inventario operativo** — ventas en mostrador
 
 | Acción | Descripción |
 |--------|-------------|
-| Abrir turno | Inicia jornada de caja con fondo inicial |
-| Buscar productos | Por nombre, código o escaneo de código de barras |
-| Agregar al carrito | Cantidades, descuentos aplicables automáticamente |
-| Cobrar | Registra la venta y descuenta inventario del almacén del turno |
-| Cerrar turno | Cierra la caja y genera resumen del turno |
-| Pantalla completa | Interfaz optimizada para mostrador |
+| Abrir turno | Inicia jornada de caja en un almacén indicando el **fondo inicial** (puede ser `$0`) |
+| Buscar productos | Por nombre, SKU o escaneo de código de barras (`F2` enfoca el buscador) |
+| Agregar al carrito | Cantidades, descuentos aplicables automáticamente y opción de **Deshacer** tras vaciar el carrito |
+| Cobrar (`F9`) | Panel integrado con **pago mixto** (efectivo, tarjeta y transferencia), importes rápidos en efectivo, cálculo de cambio y referencia opcional |
+| Cerrar turno (arqueo ciego) | Capturas el efectivo contado sin ver antes el esperado; al confirmar muestra esperado, contado, diferencia y totales por forma de pago |
+| Pantalla completa | Interfaz optimizada para mostrador; en tablet y celular incluye barra fija inferior y hoja desplegable del carrito |
 
 ### Requisitos previos
 
@@ -30,8 +30,11 @@ Módulo de **punto de venta** e **inventario operativo** — ventas en mostrador
 - Usuario con almacén asignado (o rol con `warehouses.all`)
 - Turno abierto antes de vender
 
-### Notas
+### Atajos y cobro
 
+- **`F2`** enfoca la búsqueda de productos; **`F9`** abre el panel de cobro.
+- En el panel de cobro, **`Enter`** confirma el pago y **`Esc`** regresa al carrito.
+- Puedes combinar varios pagos parciales (por ejemplo, una parte en tarjeta y el resto en efectivo). Solo el pago en efectivo puede exceder el saldo restante y generar cambio.
 - El rol **Cajero** solo accede a esta pantalla y a su perfil.
 - Las ventas quedan ligadas al turno y al almacén activo.
 
@@ -50,8 +53,8 @@ Módulo de **punto de venta** e **inventario operativo** — ventas en mostrador
 | Acción | Descripción |
 |--------|-------------|
 | Listar ventas | Historial de tickets emitidos |
-| Ver detalle | Productos, totales, método de pago |
-| Reimprimir | Ticket térmico o PDF |
+| Ver detalle | Productos, totales, formas de pago y cambio |
+| Reimprimir | Ticket térmico (58 mm u 80 mm según configuración) o PDF |
 | Filtrar | Por fecha, turno o búsqueda |
 
 ---

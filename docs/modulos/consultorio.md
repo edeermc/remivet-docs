@@ -16,12 +16,12 @@ Módulo clínico: **clientes y mascotas**, **agenda**, **consulta médica** y ca
 
 | Acción | Quién suele hacerlo | Permiso |
 |--------|---------------------|---------|
-| Ver calendario y lista de citas | Todos con acceso | recepción o consulta |
-| Agendar cita nueva | Recepción | `clinic.reception` |
+| Ver calendario y lista de citas | Todos con acceso (incluye vista de día con horarios libres) | recepción o consulta |
+| Agendar cita nueva | Recepción (atajo **`N`** en lista o calendario) | `clinic.reception` |
 | Reagendar / cancelar | Recepción | `clinic.reception` |
 | Completar servicio de estética | Recepción | `clinic.reception` |
-| Iniciar consulta médica | Veterinario | `clinic.consultation` |
-| Imprimir ticket de cita | Recepción / consulta | recepción o consulta |
+| Iniciar o continuar consulta médica | Veterinario (**Atender**) | `clinic.consultation` |
+| Imprimir ticket de cita | Recepción / consulta (58 mm u 80 mm) | recepción o consulta |
 | Cotizar disponibilidad y precio | Recepción | `clinic.reception` |
 
 ### Configuración relacionada

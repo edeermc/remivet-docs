@@ -62,7 +62,7 @@ Productos dados de baja por merma, vencimiento o ajuste negativo.
 | **Ruta** | `/panel/reporte/turnos-pos` |
 | **Permiso** | `reports` |
 
-Resumen por turno de caja: fondo inicial, ventas, cierre, diferencias.
+Resumen por turno de caja: fondo inicial, desglose por **forma de pago** (efectivo, tarjeta y transferencia), efectivo esperado vs. contado y **diferencia de arqueo** (exportable a PDF).
 
 ---
 
